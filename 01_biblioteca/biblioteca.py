@@ -22,7 +22,7 @@ class Libro:
         if self._disponible:
             estado = "Disponible"
         else:
-            "Prestado"
+            estado = "Prestado"
         return f"Título: {self.titulo}, Autor: {self.autor}, Año: {self.anio}, Estado: {estado}"
 
 
